@@ -3,6 +3,7 @@ price * 100 % numPeople
 (rethink subtotal calculation algorithm)
 
 Remove name
+
 Remove item
 
 Automatically calculate/update subtotal
